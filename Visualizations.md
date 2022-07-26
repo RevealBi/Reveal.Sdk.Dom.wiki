@@ -319,6 +319,13 @@ document.Visualizations.Add(new TextBoxVisualization("TextBox").SetText("This is
 # Text View
 
 ```csharp
+document.Visualizations.Add(new TextViewVisualization("TextView", excelDataSourceItem)
+                .SetColumns("Territory", "Conversions", "Spend"));
+```
+
+# Text
+
+```csharp
 document.Visualizations.Add(new TextVisualization("Text", excelDataSourceItem).SetLabel("Budget").SetValue("Spend")
                 .ConfigureSettings(settings =>
                 {
