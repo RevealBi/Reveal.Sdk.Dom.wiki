@@ -91,6 +91,15 @@ document.Visualizations.Add(new ComboChartVisualization("Combo", excelDataSource
                 }));
 ```
 
+# Custom
+
+```csharp
+document.Visualizations.Add(new CustomVisualization("Custom", excelDataSourceItem)
+                .SetUrl("https://dl.infragistics.com/reportplus/diy/HelloWorld-Desktop-EN.html")
+                .SetRows("Territory", "CampaignID")
+                .SetValues("Spend", "Budget"));
+```
+
 # Doughnut
 
 ```csharp
